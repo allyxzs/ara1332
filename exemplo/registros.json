@@ -1,0 +1,12 @@
+{
+  "records": [
+    {"id": "lit-001", "title": "The Ink Blue Library", "author": "Marina Vale", "year": 1998, "genre": "novel", "language": "en", "pages": 342, "isbn": "9780306406157", "subjects": ["libraries", "memory"]},
+    {"id": "lit-002", "title": "Cartas do Farol", "author": "Tomás Ribeiro", "year": 1974, "genre": "letters", "language": "pt", "pages": 188, "isbn": "9783161484100", "subjects": ["sea", "correspondence"]},
+    {"id": "lit-003", "title": "Poemas de la Niebla", "author": "Lucía Ferrer", "year": 1962, "genre": "poetry", "language": "es", "pages": 96, "isbn": "9780201379624", "subjects": ["fog", "lyric"]},
+    {"id": "lit-004", "title": "The Ink Blue Library", "author": "Marina Vale", "year": 1998, "genre": "novel", "language": "en", "pages": 342, "isbn": "978-0-306-40615-7", "subjects": ["libraries", "memory"]},
+    {"id": "lit-005", "title": "A Field Guide to Lost Verses", "author": "Ana Prado", "year": 2011, "genre": "essay", "language": "en", "pages": 264, "isbn": "9780132350884", "subjects": ["poetry", "archives"]},
+    {"id": "lit-006", "title": "Crónica sin fecha", "author": "", "year": 0, "genre": "", "language": "es", "pages": 0, "isbn": "", "subjects": []},
+    {"id": "lit-007", "title": "O Jardim de Papel", "author": "Inês Duarte", "year": 2005, "genre": "novel", "language": "pt", "pages": 421, "isbn": "9780596517748", "subjects": ["gardens", "family"]},
+    {"id": "lit-008", "title": "Marginalia", "author": "Jonas Feld", "year": 1987, "genre": "essay", "language": "en", "pages": 203, "isbn": "9781449355739", "subjects": ["reading", "notes"]}
+  ]
+}
